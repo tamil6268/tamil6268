@@ -1,76 +1,33 @@
-# 💫 About Me
+<p align="center"><img src="./assets/header.svg" width="100%" alt="Tamilarasan S, Full Stack Software Engineer with 3+ years building production web and mobile apps"/></p>
 
-👋 Hi, I'm **Tamilarasan S**, a **Full Stack Software Engineer** with **3+ years of experience** building production web and mobile applications.
+<p align="center">
+<a href="https://bughunter-tamils-projects-5cb33006.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=react&logoColor=61DAFB" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/tamilarasan-s-84aa56386"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:ts7371797@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+</p>
 
-- 💻 I work mainly with **React, Next.js, Node.js, TypeScript and GraphQL**
-- 📱 Currently leading the **Edalca Android app** with **React Native and Expo**
-- 🤖 I build **AI features into business tools**: LLM document reading, streaming assistants and resume analysis
-- 🚀 I own products end to end, from API design to deployment on **AWS, VPS (Nginx, PM2) and Vercel**
-- 🌱 Currently deepening **PostgreSQL, Docker and Terraform**
-- 📫 Reach me at **ts7371797@gmail.com**
+## 👋 About Me
 
----
+I'm a **Full Stack Software Engineer** who takes products from first idea to production. I work mainly with **React, Next.js, Node.js, TypeScript and GraphQL**, and I'm currently leading the **Edalca Android app** with **React Native and Expo**.
 
-## 🌐 Connect
+I also build **AI features into business tools**, including LLM document reading, streaming assistants and resume analysis. Right now I'm deepening my **PostgreSQL, Docker and Terraform**.
 
-<a href="mailto:ts7371797@gmail.com"><img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="Gmail"/></a>
-<a href="https://www.linkedin.com/in/tamilarasan-s-84aa56386"><img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="LinkedIn"/></a>
-<a href="https://bughunter-tamils-projects-5cb33006.vercel.app/"><img src="https://img.shields.io/static/v1?message=Portfolio&logo=react&label=&color=61DAFB&logoColor=black&labelColor=&style=for-the-badge" height="35" alt="Portfolio"/></a>
-
----
-
-## 💻 Tech Stack
-
-**Frontend and Mobile**
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" alt="typescript"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="30" alt="nextjs"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg" height="30" alt="redux"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" height="30" alt="tailwindcss"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/materialui/materialui-original.svg" height="30" alt="materialui"/>
-
-React.js, Next.js, React Native, Expo, Redux Toolkit, TanStack Query, i18next
-
-**Backend and Databases**
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="30" alt="nodejs"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" height="30" alt="express"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/graphql/graphql-plain.svg" height="30" alt="graphql"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/socketio/socketio-original.svg" height="30" alt="socketio"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="30" alt="mongodb"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongoose/mongoose-original.svg" height="30" alt="mongoose"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="30" alt="postgresql"/>
-
-REST APIs, GraphQL Subscriptions, Socket.io, MongoDB, PostgreSQL
-
-**AI**
-
-LLM API integration, document reading, streaming AI assistants, workflow automation
-
-**Cloud, DevOps and Tools**
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original.svg" height="30" alt="amazonwebservices"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="30" alt="docker"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg" height="30" alt="nginx"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="30" alt="git"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="30" alt="github"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gitlab/gitlab-original.svg" height="30" alt="gitlab"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" height="30" alt="postman"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="30" alt="figma"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original.svg" height="30" alt="jira"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="30" alt="vscode"/>
-
-AWS (EC2, S3, Lambda), Docker, Nginx, PM2, CI/CD, Vercel, Netlify
-
-**Familiar with:** Terraform, Ansible, Grafana, Prometheus, Loki, InfluxDB, ClickHouse
-
----
+<p align="center"><img src="./assets/pipeline.svg" width="100%" alt="How I work: understand the problem, design API and data, build, add AI where it helps, deploy, support"/></p>
 
 ## 🏗️ Featured Projects
+
+<p align="center">
+<a href="https://edalcahub.com/"><img src="./assets/edalca.svg" width="410" alt="Edalca: field service and work order platform"/></a>
+<a href="https://www.mystaffingcrm.com/"><img src="./assets/crm.svg" width="410" alt="AI-powered CRM and sales portal"/></a>
+<a href="https://www.whrms.com/"><img src="./assets/hrms.svg" width="410" alt="HR management system"/></a>
+<a href="https://www.fertigenyx.com/"><img src="./assets/healthcare.svg" width="410" alt="Fertigenyx and Garbhagudi healthcare platforms"/></a>
+<a href="https://cooddle.com/"><img src="./assets/cooddle.svg" width="410" alt="Cooddle childcare management"/></a>
+<img src="./assets/findmemail.svg" width="410" alt="Findmemail lead generation platform"/>
+</p>
+
+<details>
+<summary><b>Read the project details</b></summary>
+<br>
 
 ### 🔹 [Edalca - Field Service and Work Order Platform](https://edalcahub.com/)
 - Web app with Hub, Work Orders, Reports and Settings modules, and multi-language support
@@ -108,19 +65,27 @@ AWS (EC2, S3, Lambda), Docker, Nginx, PM2, CI/CD, Vercel, Netlify
 - Tech: **React.js, Node.js, Express.js, MongoDB, TypeScript**
 - Role: **Full Stack Developer**
 
----
+</details>
+
+## 💻 Tech Stack
+
+<p align="center"><img src="./assets/tech-stack.svg" width="100%" alt="Tech stack: HTML5, CSS3, JavaScript, TypeScript, React, Next.js, React Native, Redux, Tailwind CSS, Material UI, Node.js, Express.js, GraphQL, Socket.io, MongoDB, Mongoose, PostgreSQL, AWS, Docker, Nginx, Git, GitHub, GitLab, Postman, Figma, Jira, VS Code"/></p>
+
+**Also using:** Expo, TanStack Query, i18next, REST APIs, GraphQL Subscriptions, PM2, CI/CD, Vercel, Netlify
+
+**AI:** LLM API integration, document reading, streaming AI assistants, workflow automation
+
+**Familiar with:** Terraform, Ansible, Grafana, Prometheus, Loki, InfluxDB, ClickHouse
 
 ## 📜 Certifications
 
 - AWS Certifications
 - TCS iON Career Edge - Young Professional
 
----
+## 📊 GitHub Activity
 
-## 📊 GitHub Stats
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=tamil6268&theme=radical&include_all_commits=true)
-
-![GitHub streak](https://streak-stats.demolab.com/?user=tamil6268&theme=radical)
-
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=tamil6268&theme=radical&layout=compact)
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=tamil6268&show_icons=true&include_all_commits=true&bg_color=0d1117&title_color=61DAFB&text_color=e6edf3&icon_color=A259FF&border_color=30363d" height="170" alt="GitHub stats"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tamil6268&layout=compact&bg_color=0d1117&title_color=61DAFB&text_color=e6edf3&icon_color=A259FF&border_color=30363d" height="170" alt="Top languages"/>
+</p>
+<p align="center"><img src="https://streak-stats.demolab.com/?user=tamil6268&background=0d1117&border=30363d&ring=61DAFB&fire=A259FF&currStreakLabel=61DAFB&sideLabels=e6edf3&sideNums=e6edf3&currStreakNum=e6edf3&dates=8b949e" alt="GitHub streak"/></p>
