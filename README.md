@@ -1,4 +1,4 @@
-<p align="center"><img src="./header.svg" width="100%" alt="Tamilarasan S, Full Stack Software Engineer with 3+ years building production web and mobile apps"/></p>
+<p align="center"><img src="./header-v3.svg" width="100%" alt="Tamilarasan S, Software Engineer with 3+ years building production web apps, now building mobile apps too"/></p>
 
 <p align="center">
 <a href="https://bughunter-tamils-projects-5cb33006.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=react&logoColor=61DAFB" alt="Portfolio"/></a>
@@ -8,7 +8,7 @@
 
 ## 👋 About Me
 
-I'm a **Full Stack Software Engineer** who takes products from first idea to production. I work mainly with **React, Next.js, Node.js, TypeScript and GraphQL**, and build mobile apps with **React Native and Expo**.
+I'm a **Software Engineer** who takes products from first idea to production. I work mainly with **React, Next.js, Node.js, TypeScript and GraphQL**. I've recently started building mobile apps too, with **React Native and Expo**.
 
 My work covers **HR systems, sales CRMs, healthcare platforms, field service and childcare products**.
 
