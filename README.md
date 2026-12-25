@@ -8,7 +8,9 @@
 
 ## 👋 About Me
 
-I'm a **Full Stack Software Engineer** who takes products from first idea to production. I work mainly with **React, Next.js, Node.js, TypeScript and GraphQL**, and I'm currently leading the **Edalca Android app** with **React Native and Expo**.
+I'm a **Full Stack Software Engineer** who takes products from first idea to production. I work mainly with **React, Next.js, Node.js, TypeScript and GraphQL**, and build mobile apps with **React Native and Expo**.
+
+My work covers **HR systems, sales CRMs, healthcare platforms, field service and childcare products**.
 
 I also build **AI features into business tools**, including LLM document reading, streaming assistants and resume analysis. Right now I'm deepening my **PostgreSQL, Docker and Terraform**.
 
