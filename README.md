@@ -1,4 +1,4 @@
-<p align="center"><img src="./assets/header.svg" width="100%" alt="Tamilarasan S, Full Stack Software Engineer with 3+ years building production web and mobile apps"/></p>
+<p align="center"><img src="./header.svg" width="100%" alt="Tamilarasan S, Full Stack Software Engineer with 3+ years building production web and mobile apps"/></p>
 
 <p align="center">
 <a href="https://bughunter-tamils-projects-5cb33006.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=react&logoColor=61DAFB" alt="Portfolio"/></a>
@@ -12,17 +12,17 @@ I'm a **Full Stack Software Engineer** who takes products from first idea to pro
 
 I also build **AI features into business tools**, including LLM document reading, streaming assistants and resume analysis. Right now I'm deepening my **PostgreSQL, Docker and Terraform**.
 
-<p align="center"><img src="./assets/pipeline.svg" width="100%" alt="How I work: understand the problem, design API and data, build, add AI where it helps, deploy, support"/></p>
+<p align="center"><img src="./pipeline.svg" width="100%" alt="How I work: understand the problem, design API and data, build, add AI where it helps, deploy, support"/></p>
 
 ## 🏗️ Featured Projects
 
 <p align="center">
-<a href="https://edalcahub.com/"><img src="./assets/edalca.svg" width="410" alt="Edalca: field service and work order platform"/></a>
-<a href="https://www.mystaffingcrm.com/"><img src="./assets/crm.svg" width="410" alt="AI-powered CRM and sales portal"/></a>
-<a href="https://www.whrms.com/"><img src="./assets/hrms.svg" width="410" alt="HR management system"/></a>
-<a href="https://www.fertigenyx.com/"><img src="./assets/healthcare.svg" width="410" alt="Fertigenyx and Garbhagudi healthcare platforms"/></a>
-<a href="https://cooddle.com/"><img src="./assets/cooddle.svg" width="410" alt="Cooddle childcare management"/></a>
-<img src="./assets/findmemail.svg" width="410" alt="Findmemail lead generation platform"/>
+<a href="https://edalcahub.com/"><img src="./edalca.svg" width="410" alt="Edalca: field service and work order platform"/></a>
+<a href="https://www.mystaffingcrm.com/"><img src="./crm.svg" width="410" alt="AI-powered CRM and sales portal"/></a>
+<a href="https://www.whrms.com/"><img src="./hrms.svg" width="410" alt="HR management system"/></a>
+<a href="https://www.fertigenyx.com/"><img src="./healthcare.svg" width="410" alt="Fertigenyx and Garbhagudi healthcare platforms"/></a>
+<a href="https://cooddle.com/"><img src="./cooddle.svg" width="410" alt="Cooddle childcare management"/></a>
+<img src="./findmemail.svg" width="410" alt="Findmemail lead generation platform"/>
 </p>
 
 <details>
@@ -69,7 +69,7 @@ I also build **AI features into business tools**, including LLM document reading
 
 ## 💻 Tech Stack
 
-<p align="center"><img src="./assets/tech-stack.svg" width="100%" alt="Tech stack: HTML5, CSS3, JavaScript, TypeScript, React, Next.js, React Native, Redux, Tailwind CSS, Material UI, Node.js, Express.js, GraphQL, Socket.io, MongoDB, Mongoose, PostgreSQL, AWS, Docker, Nginx, Git, GitHub, GitLab, Postman, Figma, Jira, VS Code"/></p>
+<p align="center"><img src="./tech-stack.svg" width="100%" alt="Tech stack: HTML5, CSS3, JavaScript, TypeScript, React, Next.js, React Native, Redux, Tailwind CSS, Material UI, Node.js, Express.js, GraphQL, Socket.io, MongoDB, Mongoose, PostgreSQL, AWS, Docker, Nginx, Git, GitHub, GitLab, Postman, Figma, Jira, VS Code"/></p>
 
 **Also using:** Expo, TanStack Query, i18next, REST APIs, GraphQL Subscriptions, PM2, CI/CD, Vercel, Netlify
 
