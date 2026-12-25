@@ -22,7 +22,7 @@ I also build **AI features into business tools**, including LLM document reading
 <a href="https://edalcahub.com/"><img src="./edalca.svg" width="410" alt="Edalca: field service and work order platform"/></a>
 <a href="https://www.mystaffingcrm.com/"><img src="./crm.svg" width="410" alt="AI-powered CRM and sales portal"/></a>
 <a href="https://www.whrms.com/"><img src="./hrms.svg" width="410" alt="HR management system"/></a>
-<a href="https://www.fertigenyx.com/"><img src="./healthcare.svg" width="410" alt="Fertigenyx and Garbhagudi healthcare platforms"/></a>
+<a href="https://www.garbhagudi.com/"><img src="./healthcare.svg" width="410" alt="Fertigenyx and Garbhagudi healthcare platforms"/></a>
 <a href="https://cooddle.com/"><img src="./cooddle.svg" width="410" alt="Cooddle childcare management"/></a>
 <img src="./findmemail.svg" width="410" alt="Findmemail lead generation platform"/>
 </p>
