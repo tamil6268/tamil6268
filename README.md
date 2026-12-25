@@ -50,7 +50,7 @@ I also build **AI features into business tools**, including LLM document reading
 - Tech: **Next.js, Node.js, Express.js, MongoDB, GraphQL, VPS (Nginx, PM2)**
 - Role: **Full Stack Developer**
 
-### 🔹 [Fertigenyx](https://www.fertigenyx.com/) and [Garbhagudi IVF](https://www.garbhagudi.com/)
+### 🔹[Garbhagudi IVF](https://www.garbhagudi.com/)
 - Healthcare platforms with appointment booking, doctor consultations, blogs and FAQs
 - Took Fertigenyx from first build to production, including hosting, DNS and SEO
 - Tech: **Next.js, TypeScript, Tailwind CSS, GraphQL, Zoho CRM, Hygraph**
